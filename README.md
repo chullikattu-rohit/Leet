@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/chullikattu-rohit/Leet/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/chullikattu-rohit/Leet/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/chullikattu-rohit/Leet/tree/master/0143-reorder-list) |
 | [0232-implement-queue-using-stacks](https://github.com/chullikattu-rohit/Leet/tree/master/0232-implement-queue-using-stacks) |
 ## Recursion
@@ -127,4 +128,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/chullikattu-rohit/Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/chullikattu-rohit/Leet/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/chullikattu-rohit/Leet/tree/master/0088-merge-sorted-array) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chullikattu-rohit/Leet/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chullikattu-rohit/Leet/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chullikattu-rohit/Leet/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
